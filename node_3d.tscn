@@ -1,0 +1,344 @@
+[gd_scene format=3 uid="uid://bhyxcewtmqhiq"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4xowi"]
+
+[sub_resource type="Environment" id="Environment_a202f"]
+background_energy_multiplier = 0.0
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_4xowi"]
+
+[node name="Node3D" type="Node3D" unique_id=1164578267]
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1797827122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.12444, 1.6491218, 16.186213)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=711000040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.54763365, 0)
+shape = SubResource("CapsuleShape3D_4xowi")
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=1986493414]
+transform = Transform3D(0.9999876, 0.0020839947, -0.004529846, -0.0021021909, 0.99998975, -0.0040159104, 0.0045214295, 0.0040253834, 0.99998176, -0.93204117, 0.5510216, -0.86229897)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Player/Camera3D" unique_id=554542505]
+transform = Transform3D(1, -1.1641532e-10, 0, -1.1823431e-10, 1, -4.656613e-10, 9.313226e-10, -4.656613e-10, 1, -0.004289627, 2.0403922, -0.00819397)
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 15.0
+spot_angle = 30.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1717302531]
+environment = SubResource("Environment_a202f")
+
+[node name="world" type="Node3D" parent="." unique_id=1786230674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.22304773, 14.496294)
+
+[node name="Lantai" type="CSGBox3D" parent="." unique_id=1145710143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.990096, -0.43159914, 13.20939)
+use_collision = true
+size = Vector3(64.6839, 0.90491897, 74.61096)
+
+[node name="Dindinglorong1" type="CSGBox3D" parent="Lantai" unique_id=1615189248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7842827, 2.0927758, 0.88777447)
+size = Vector3(0.2, 3.5, 40)
+
+[node name="Dindinglorong3" type="CSGBox3D" parent="Lantai" unique_id=692363102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.418945, 1.9543128, 1.11724)
+size = Vector3(0.2, 3.5, 40)
+metadata/_edit_lock_ = true
+
+[node name="Sekat mandi1" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=975876120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.072348595, 17.495102)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi1" unique_id=261247160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3340844, 0)
+operation = 2
+size = Vector3(1.2, 2.61062, 1)
+
+[node name="Sekat mandi8" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=325319546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9293327, 0.11867428, 13.074837)
+size = Vector3(0.2, 3.4910889, 4.569336)
+
+[node name="Lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi8" unique_id=588318978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3340844, 0)
+operation = 2
+size = Vector3(1.2, 2.61062, 1)
+
+[node name="Sekat mandi9" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=172709197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9293327, 0.11867428, 8.531461)
+size = Vector3(0.2, 3.4910889, 4.569336)
+
+[node name="Lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi9" unique_id=351092807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3340844, 0)
+operation = 2
+size = Vector3(1.2, 2.61062, 1)
+
+[node name="Sekat mandi10" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=1970300052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9293327, 0.11867428, -6.516308)
+size = Vector3(0.2, 3.4910889, 4.569336)
+
+[node name="Lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi10" unique_id=1299623949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3340844, 0)
+operation = 2
+size = Vector3(1.2, 2.61062, 1)
+
+[node name="Sekat mandi11" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=559555730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9293327, 0.11867428, -10.991407)
+size = Vector3(0.2, 3.4910889, 4.569336)
+
+[node name="Lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi11" unique_id=651887851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3340844, 0)
+operation = 2
+size = Vector3(1.2, 2.61062, 1)
+
+[node name="Sekat mandi12" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=1653751719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9293327, 0.11867428, -15.529274)
+size = Vector3(0.2, 3.4910889, 4.569336)
+
+[node name="Lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi12" unique_id=1185158060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3340844, 0)
+operation = 2
+size = Vector3(1.2, 2.61062, 1)
+
+[node name="Sekat mandi2" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=340852385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.072348595, 12.991173)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi2" unique_id=306756011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25690353, 0)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="Sekat mandi3" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=577690275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.072348595, 8.423671)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi3" unique_id=292506429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.34933376, 0)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="Sekat mandi4" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=16425199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.072348595, -8.899862)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi4" unique_id=1739910521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.27324486, 0)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="Sekat mandi5" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=179592832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.072348595, -13.447336)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi5" unique_id=1808492612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.36119127, 0)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="Sekat mandi6" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=279506409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.07853794, -17.98342)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi6" unique_id=355450605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38302135, 0)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="Sekat mandi7" type="CSGBox3D" parent="Lantai/Dindinglorong3" unique_id=2021432323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.898926, 0.07853794, -4.3179655)
+size = Vector3(0.2, 3.3984375, 4.569336)
+
+[node name="Lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong3/Sekat mandi7" unique_id=27330506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.26609087, 0)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="Dindinglorong4" type="CSGBox3D" parent="Lantai" unique_id=928944956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.487248, 2.1333055, 0.88777447)
+size = Vector3(0.2, 3.5, 40)
+metadata/_edit_lock_ = true
+
+[node name="Lubangpintu1" type="CSGBox3D" parent="Lantai/Dindinglorong4" unique_id=851548613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.28335655, 2.8114605)
+operation = 2
+size = Vector3(1.2, 2.844995, 1.3331299)
+
+[node name="Dindinglorong2" type="CSGBox3D" parent="Lantai" unique_id=1049740796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7375402, 2.09307, 0.88777447)
+size = Vector3(0.2, 3.5, 40)
+
+[node name="lubangpintu" type="CSGBox3D" parent="Lantai/Dindinglorong2" unique_id=1025575138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.58255696, -1.2192745)
+operation = 2
+size = Vector3(1.2, 2.611, 1.493)
+
+[node name="lubangpintu2" type="CSGBox3D" parent="Lantai/Dindinglorong2" unique_id=734324734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.35396004, -9.098722)
+operation = 2
+size = Vector3(1.2, 2.611, 1.493)
+
+[node name="lubangpintu3" type="CSGBox3D" parent="Lantai/Dindinglorong2" unique_id=1616832814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.35256696, -16.530104)
+operation = 2
+size = Vector3(1.2, 2.611, 1.493)
+
+[node name="lubangpintu4" type="CSGBox3D" parent="Lantai/Dindinglorong2" unique_id=276028026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.6919558, 7.990326)
+operation = 2
+size = Vector3(1.2, 2.611, 1.493)
+
+[node name="lubangpintu5" type="CSGBox3D" parent="Lantai/Dindinglorong2" unique_id=1097483617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.47727418, 16.536877)
+operation = 2
+size = Vector3(1.2, 2.611, 1.493)
+
+[node name="sekatkamar1" type="CSGBox3D" parent="Lantai" unique_id=2077244486]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 4.757927, 2.0004516, 20.656498)
+size = Vector3(6, 3.6295776, 0.2)
+
+[node name="sekatkamar2" type="CSGBox3D" parent="Lantai" unique_id=1603027105]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 4.7465897, 2.0806408, 12.702373)
+size = Vector3(6, 3.5493622, 0.2)
+
+[node name="sekatkamar3" type="CSGBox3D" parent="Lantai" unique_id=240180023]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 4.7546577, 2.0723548, 4.6704054)
+size = Vector3(6, 3.425415, 0.2)
+
+[node name="sekatkamar9" type="CSGBox3D" parent="Lantai" unique_id=1828956661]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.452504, 1.9509501, -14.625256)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar10" type="CSGBox3D" parent="Lantai" unique_id=1434676772]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.452504, 2.1075025, -10.16681)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar11" type="CSGBox3D" parent="Lantai" unique_id=392276045]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.452504, 2.0665119, -5.4699235)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar15" type="CSGBox3D" parent="Lantai" unique_id=799404734]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.452504, 2.0665119, -1.0795469)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar12" type="CSGBox3D" parent="Lantai" unique_id=1970145639]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.452504, 2.06579, 16.346024)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar13" type="CSGBox3D" parent="Lantai" unique_id=598842294]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.52382, 2.0447161, 11.885779)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar14" type="CSGBox3D" parent="Lantai" unique_id=1289628214]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 15.452504, 2.010471, 7.3292456)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar16" type="CSGBox3D" parent="Lantai" unique_id=1115352826]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, 16.440147)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar17" type="CSGBox3D" parent="Lantai" unique_id=1935204030]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, 11.980559)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar18" type="CSGBox3D" parent="Lantai" unique_id=1256378814]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, 7.5422087)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar19" type="CSGBox3D" parent="Lantai" unique_id=1070727292]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, -3.1644773)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar20" type="CSGBox3D" parent="Lantai" unique_id=1222069222]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, -7.508348)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar21" type="CSGBox3D" parent="Lantai" unique_id=498309425]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, -12.006957)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar22" type="CSGBox3D" parent="Lantai" unique_id=1658918610]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 24.490807, 2.010471, -16.503675)
+size = Vector3(4, 3.5, 0.2)
+
+[node name="sekatkamar4" type="CSGBox3D" parent="Lantai" unique_id=1474966718]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 4.844681, 2.1076288, -4.22787)
+size = Vector3(6, 3.5254517, 0.2)
+
+[node name="sekatkamar5" type="CSGBox3D" parent="Lantai" unique_id=43394820]
+transform = Transform3D(-0.99970067, 0.012932528, 0.020766145, 0.012533068, 0.9997361, -0.019252477, -0.021009648, -0.018986454, -0.9995989, 4.844486, 1.9523884, -12.550185)
+size = Vector3(6, 3.4892883, 0.2)
+
+[node name="sekatkamar6" type="CSGBox3D" parent="Lantai" unique_id=365424342]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 4.6915016, 2.0180411, -19.17958)
+size = Vector3(6, 3.548767, 0.2)
+
+[node name="sekatkamar7" type="CSGBox3D" parent="Lantai" unique_id=1100594256]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 19.881073, 2.0502691, -19.021317)
+size = Vector3(13, 3.4214141, 0.2)
+
+[node name="sekatkamar8" type="CSGBox3D" parent="Lantai" unique_id=374982332]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 19.88235, 2.0071905, 20.800056)
+size = Vector3(13, 3.421, 0.2)
+
+[node name="sekatkamar23" type="CSGBox3D" parent="Lantai" unique_id=478942432]
+transform = Transform3D(-0.99970067, 0.012932529, 0.020766146, 0.01292974, 0.9999164, -0.00026858127, -0.020767882, 1.7347235e-18, -0.9997843, 10.60134, 1.8423982, 20.731255)
+size = Vector3(5.718628, 4.028371, 0.2)
+
+[node name="sekatkamar24" type="CSGBox3D" parent="Lantai" unique_id=925920408]
+transform = Transform3D(-0.9999147, 0.012929219, -0.0018518213, 0.012929742, 0.9999165, -0.00026858124, 0.0018482003, -0.00029250205, -0.9999983, 10.539556, 1.8076353, -19.025343)
+size = Vector3(5.718628, 4.028371, 0.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Lantai/sekatkamar24" unique_id=506710473]
+transform = Transform3D(1, 4.978915e-10, -1.1641532e-10, -4.3496584e-10, 1, 2.910383e-11, -1.1641532e-10, 2.910383e-11, 1, -0.0011196136, -0.086526275, 2.336502e-05)
+operation = 2
+size = Vector3(1.2, 2.611, 1)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=395480439]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1119739258]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=1636591112]
+shape = SubResource("ConvexPolygonShape3D_4xowi")
+
+[node name="Stairs" type="Node3D" parent="." unique_id=838307132]
+
+[node name="Anaktangga1" type="CSGBox3D" parent="Stairs" unique_id=1287632338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.78511, 0.21673733, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga2" type="CSGBox3D" parent="Stairs" unique_id=1321788799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.254135, 0.52865154, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga3" type="CSGBox3D" parent="Stairs" unique_id=1081807029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.739227, 0.8709809, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga4" type="CSGBox3D" parent="Stairs" unique_id=159484630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.208225, 1.1959169, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga5" type="CSGBox3D" parent="Stairs" unique_id=232559442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.665745, 1.4918761, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga6" type="CSGBox3D" parent="Stairs" unique_id=1588910149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.10014, 1.7876, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga7" type="CSGBox3D" parent="Stairs" unique_id=64527825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.553238, 2.1113663, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga8" type="CSGBox3D" parent="Stairs" unique_id=332442177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.001465, 2.361982, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga9" type="CSGBox3D" parent="Stairs" unique_id=1874378601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.534653, 2.7192204, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
+
+[node name="Anaktangga10" type="CSGBox3D" parent="Stairs" unique_id=1453821728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.0412, 3.0734298, -7.076869)
+size = Vector3(0.46171874, 0.33371583, 2.38562)
